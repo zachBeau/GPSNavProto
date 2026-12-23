@@ -1,3 +1,8 @@
+// GPSNavProto
+// Copyright 2026 Zach Beauchamp and projectIcarus
+// SPDX-FileCopyrightText: 2026 Zach Beauchamp and projectIcarus
+// SPDX-License-Identifier: Apache-2.0
+
 #ifdef __has_include
     #if __has_include("lvgl.h")
         #ifndef LV_LVGL_H_INCLUDE_SIMPLE

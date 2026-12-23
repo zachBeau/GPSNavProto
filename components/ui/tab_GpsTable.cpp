@@ -1,6 +1,7 @@
-//
-// Created by zachb on 12/21/2026.
-//
+// GPSNavProto
+// Copyright 2026 Zach Beauchamp and projectIcarus
+// SPDX-FileCopyrightText: 2026 Zach Beauchamp and projectIcarus
+// SPDX-License-Identifier: Apache-2.0
 
 #include "uiInternal.hpp"
 
