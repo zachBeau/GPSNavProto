@@ -4,9 +4,19 @@ A handheld GPS navigator prototype: enter a target coordinate on a 4.3" touchscr
 
 Built with ESP-IDF 6.1, LVGL 9.6 and C++ on a Sunton ESP32-8048S043C (ESP32-S3).
 
-> **Status:** prototype, in progress. GPS position and the UI work; target navigation and the compass are being built.
+> **Status:** prototype
 
-<!-- Add a photo of the device here, e.g. ![GPSNavProto](docs/images/device.jpg) -->
+![GPSNavProto](docs/20261229_152755.jpg)
+![GPSNavProto](docs/20261229_152812.jpg)
+![GPSNavProto](docs/20261229_152851.jpg)
+![GPSNavProto](docs/20261229_152937.jpg)
+![GPSNavProto](docs/20261229_152944.jpg)
+![GPSNavProto](docs/20261229_152953.jpg)
+![GPSNavProto](docs/20261229_153002.jpg)
+![GPSNavProto](docs/20261229_153041.jpg)
+![GPSNavProto](docs/20261229_153052.jpg)
+
+ <!-- Add a photo of the device here, e.g. ![GPSNavProto](docs/images/device.jpg) -->
 
 ## Features
 
