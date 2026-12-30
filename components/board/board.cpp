@@ -2,6 +2,8 @@
 // Copyright 2026 Zach Beauchamp and projectIcarus
 // SPDX-FileCopyrightText: 2026 Zach Beauchamp and projectIcarus
 // SPDX-License-Identifier: Apache-2.0
+
+
 #include "board.hpp"
 #include "driver/gpio.h"
 #include "esp_lcd_panel_rgb.h"
@@ -257,4 +259,10 @@ namespace board {
         gpio_set_level(bLight, on ? 1 : 0);
         return ESP_OK;
     }
+
+    //master bus getter
+    i2c_master_bus_handle_t i2cBus() {
+        return masterBus;
+    }
+
 }

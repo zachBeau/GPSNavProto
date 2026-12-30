@@ -19,12 +19,12 @@
 constexpr const char* TAG1 = "GPS_Setup";
 constexpr const char* TAG2 = "GPS";
 
+constexpr uart_port_t gpsPort = UART_NUM_1;
+constexpr gpio_num_t gpsRx = GPIO_NUM_18;
+constexpr int gpsBaud = 38400;
+constexpr int rxBufLen = 2048;
 
 namespace {
-    constexpr uart_port_t gpsPort = UART_NUM_1;
-    constexpr gpio_num_t gpsRx = GPIO_NUM_18;
-    constexpr int gpsBaud = 38400;
-    constexpr int rxBufLen = 2048;
 
     gps::gpsData gpsInput;
     SemaphoreHandle_t gpsMutex = nullptr;

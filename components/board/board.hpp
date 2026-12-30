@@ -12,4 +12,8 @@ namespace board {
     esp_err_t initBoard(); // panel, backlight, i2c, gt911, lvgl_port
     lv_display_t* display();
     esp_err_t setBackLight(bool);
+
+    //i2c bus getter
+    i2c_master_bus_handle_t i2cBus();
+
 }

@@ -6,7 +6,6 @@
 #include <stdio.h>
 #include "board.hpp"
 #include "ui.hpp"
-//#include "screens.hpp"
 #include "gps.hpp"
 
 #include "freertos/FreeRTOS.h"
@@ -14,6 +13,7 @@
 #include "esp_log.h"
 
 extern "C" void app_main(void) {
+
     ESP_ERROR_CHECK(board::initBoard());
 
     ESP_ERROR_CHECK(gps::init());
@@ -28,5 +28,6 @@ extern "C" void app_main(void) {
         ESP_ERROR_CHECK(board::setBackLight(true)); //turn on backlight after first draw to avoid startup lines
         lvgl_port_unlock();
     }
+
 
 }

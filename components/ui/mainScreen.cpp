@@ -7,11 +7,14 @@
 #include "uiInternal.hpp"
 #include "gpsData.hpp"
 #include "gps.hpp"
+#include "nav.hpp"
+
+
 
 namespace {
     lv_obj_t* mainScreen = nullptr;
-
     gps::gpsData gpsUI;
+    nav::Navigation target;
     lv_timer_t* gpsUpdateTimer;
 
     bool fix = false;
@@ -35,6 +38,7 @@ namespace {
         }
         ui::updateGpsTab(gpsUI);
         ui::updateLocationTab(gpsUI);
+        ui::updateNavTab(gpsUI, target);
     }
 
 }
@@ -48,16 +52,17 @@ namespace ui {
 
         lv_obj_t* gpsDataTab = lv_tabview_add_tab(mainScreen, " GPS\nDATA");
         lv_obj_t* loco = lv_tabview_add_tab(mainScreen, "Location");
-        lv_obj_t* comp = lv_tabview_add_tab(mainScreen, "Compass");
-        lv_obj_t* tab_4 = lv_tabview_add_tab(mainScreen, "test4");
+        lv_obj_t* nav = lv_tabview_add_tab(mainScreen, "Nav");
+        lv_obj_t* targ = lv_tabview_add_tab(mainScreen, "Set\nTarget");
 
         buildGpsTab(gpsDataTab);
         buildLocationTab(loco);
-        buildCompassTab(comp);
+        buildNavTab(nav);
+        buildSetTargetTab(targ, mainScreen, target);
 
-        lv_tabview_set_active(mainScreen, 2, false);  //set which tab is default
+        lv_tabview_set_active(mainScreen, 3, false);  //set which tab is default
 
-        gpsUpdateTimer = lv_timer_create(dataUpdate, 1500, nullptr);
+        gpsUpdateTimer = lv_timer_create(dataUpdate, 1000, nullptr);
         lv_timer_set_repeat_count(gpsUpdateTimer, -1);
 
         return mainScreen;

@@ -95,6 +95,7 @@ namespace gps {
         if (data < .5) {
             data = 0;
         }
+        data *= 1.852f; //convert to kph
         this->speed = data;
     }
 
@@ -152,7 +153,7 @@ namespace gps {
     }
 
     const char* gpsData::printSpeed() {
-        snprintf(buff, sizeof(buff), "%.2f", getSpeed());
+        snprintf(buff, sizeof(buff), "%.2f kph", getSpeed());
         return buff;
     }
 
